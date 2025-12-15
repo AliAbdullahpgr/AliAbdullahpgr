@@ -1,14 +1,11 @@
-<h1 align="center"> <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="36"/> Hey there! Nice to See You 👋 </h1>
+<h1 align="center">  Hey there! I LOVE YOU </h1>
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-%23ffb51e?style=for-the-badge&logo=leetcode&labelColor=black)](https://leetcode.com/u/Ali_Abdul67/)&nbsp;&nbsp;
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-%232f8d46?style=for-the-badge&logo=geeksforgeeks&labelColor=white)](https://www.geeksforgeeks.org/user/ilabhaieu8g)&nbsp;&nbsp;
-[![HackerRank](https://img.shields.io/badge/HackerRank-%2332c766?style=for-the-badge&logo=hackerrank&labelColor=%231c212b)](https://www.hackerrank.com/profile/ilabhaia1234)&nbsp;&nbsp;
-[![Codeforces](https://img.shields.io/badge/codeforces-%231c97d3?style=for-the-badge&logo=codeforces&logoColor=%23b31f25&labelColor=%23fad262)](https://codeforces.com/profile/AliAbdullah807)&nbsp;&nbsp;
-[![DevPost](https://img.shields.io/badge/DevPost%20Profile-%233acce6?style=for-the-badge&logo=devpost&labelColor=%23003e54)](https://devpost.com/aliabdullah9580)
 
-## I'm a Software Engineer & Developer!!
+## I'm a Software Engineer!!
 
-- 🌱 I am a **MERN Stack and NExtJs Developer**
+- 🌱 I am mostly a **MERN Stack and NextJs Developer**
 - 💻 Strong foundation in **C++** and **DSA** and **Stuff**
 - 👯 I’m looking to collaborate with other developers (Yess)
 - 🎯 Effective Problem Solver & Critical Thinker (hahaha)
@@ -27,8 +24,6 @@
 
 ### 🛠️ Languages and Tools
 
-<img align="left" alt="Linux" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" style="padding-right:10px;" />
-<img align="left" alt="Arch Linux" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" style="padding-right:10px;" />
 <img align="left" alt="VSCode" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="padding-right:10px;" />
 <img align="left" alt="C++" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" style="padding-right:10px;" />
 <img align="left" alt="Python" width="26px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" style="padding-right:10px;" />
