@@ -8,12 +8,12 @@
 
 ## I'm a Software Engineer & Developer!!
 
-- 🌱 I am a **MERN Stack Developer**
-- 💻 Strong foundation in **C++** and **DSA**
-- 👯 I’m looking to collaborate with other developers
-- 🎯 Effective Problem Solver & Critical Thinker
-- 🥅 2025 Goals: Build impactful and unique projects
-- ⚡ Fun fact: I love anime, cats and building stuff
+- 🌱 I am a **MERN Stack and NExtJs Developer**
+- 💻 Strong foundation in **C++** and **DSA** and **Stuff**
+- 👯 I’m looking to collaborate with other developers (Yess)
+- 🎯 Effective Problem Solver & Critical Thinker (hahaha)
+- 🥅 2026 Goals: Build impactful and unique projects and play Gta 6
+- ⚡ Fun fact: I love anime, cats and building stuff (mostly cats)
 
 ---
 
@@ -58,19 +58,23 @@
 
 ## 💼 Work Experience
 
-#### Jun 2025 - Present: Dev Weekends · Internship
+#### Jun 2025 - August: Dev Weekends · Internship
 **Software Engineer Intern**
 - Contributing to software projects remotely.
 - Collaborating with developers to enhance features and fix bugs.
 
 
+#### Agugust 2025 - Present: Vieromind
+**Fullstack Engineer**
+- Contributing to vieromind product for therapists and patients.
+- Collaborating with developers to enhance features and fix bugs and built the whole blogging system handling more than 3000 blogs.
 ---
 
  ## ⚡ Skills
   
-- **Languages:** C++, Python, JavaScript
-- **Web Development:** HTML, CSS, Tailwind, React, Node.js, MongoDB
+- **Languages:** C++, Python, JavaScript, typescript
+- **Web Development:** HTML, CSS, Tailwind, React, Node.js, NextJs MongoDB
 - **Problem Solving:** DSA (C++/Python)
-- **Tools:** Git, GitHub, VS Code, Linux
-- **Other:** DBMS, Operating Systems, Networking
-- **Soft Skills:** Teamwork, Communication, Critical Thinking
+- **Tools:** Git, GitHub, VS Code, and Github Copilot
+- **Other:** DBMS, Operating Systems, Networking(the subject)
+- **Soft Skills:** Teamwork, Communication, Critical Thinking(haha)
